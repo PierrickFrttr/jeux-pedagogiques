@@ -1,5 +1,5 @@
 window.CATALOGUE = {
-  "version": 30,
+  "version": 31,
   "site": {
     "titre": "Entreprise en Jeu",
     "intro": "Ici, on apprend en faisant. Chaque jeu vous place dans une situation d'entreprise réelle : vous incarnez un professionnel, vous analysez, vous décidez et vous voyez les conséquences de vos choix. C'est en essayant qu'on comprend."
@@ -48,6 +48,15 @@ window.CATALOGUE = {
           "description": "Mission 4 « Les eaux voisines » : en équipe, les étudiants choisissent leurs critères de comparaison, partent chercher sur internet de vrais concurrents directs et indirects, puis évaluent la pression du secteur avec les cinq forces de Porter. Ils concluent sur le positionnement de la Brasserie des Marées, dans un jeu de décisions où chaque choix modifie le budget, le délai, la fiabilité des données et la confiance du client.",
           "emoji": "🤼",
           "couleur": "#1d4f63"
+        },
+        {
+          "type": "mission",
+          "fichier": "jeux/meteo-du-large.html",
+          "auteur": "PierrickFrttr",
+          "titre": "Météo du large",
+          "description": "Mission 5 « Météo du large » : en équipe, les étudiants rangent des faits dans les six familles du PESTEL, partent chercher sur internet de vrais faits datés et sourcés, hiérarchisent les facteurs, trient les sources et recoupent un chiffre clé, puis organisent la veille. Chaque choix modifie le budget, le délai, la fiabilité des données et la confiance du client.",
+          "emoji": "🌦️",
+          "couleur": "#3c6e71"
         }
       ]
     },
